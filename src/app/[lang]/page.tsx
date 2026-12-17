@@ -8,6 +8,7 @@ import { PhotoBand } from "@/components/sections/PhotoBand";
 import { PlacesList } from "@/components/sections/PlacesList";
 import { ServiceBlock } from "@/components/sections/ServiceBlock";
 import { StayActions } from "@/components/sections/StayActions";
+import { StayRequest } from "@/components/sections/StayRequest";
 import { Button } from "@/components/ui/Button";
 import { getDictionary, hasLocale, href } from "@/content/i18n";
 import { pageMetadata } from "@/lib/seo";
@@ -29,6 +30,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     <>
       <StructuredData lang={lang} />
       <HomeHero lang={lang} introId="bun-venit" />
+      <StayRequest lang={lang} t={getDictionary(lang).stayRequest} />
       <IntroStatement id="bun-venit" statement={t.intro.statement} text={t.intro.text} />
 
       <ServiceBlock

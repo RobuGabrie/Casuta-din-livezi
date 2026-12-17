@@ -8,6 +8,7 @@ import { PageHero } from "@/components/sections/PageHero";
 import { SeasonNote } from "@/components/sections/SeasonNote";
 import { SplitIntro } from "@/components/sections/SplitIntro";
 import { StayActions } from "@/components/sections/StayActions";
+import { StayRequest } from "@/components/sections/StayRequest";
 import { StickyBookingBar } from "@/components/sections/StickyBookingBar";
 import { getDictionary, hasLocale } from "@/content/i18n";
 import { callHref } from "@/lib/contact";
@@ -37,6 +38,7 @@ export default async function Cazare({ params }: PageProps<"/[lang]/cazare">) {
         lead={t.hero.lead}
         photo={{ src: "/photos/cazare/casa-de-sus-cu-dealuri.jpg", alt: t.hero.photoAlt }}
       />
+      <StayRequest lang={lang} t={d.stayRequest} />
       <SplitIntro statement={t.intro.statement}>
         <p className="type-body-l text-muted">{t.intro.text}</p>
         <p className="type-nav whitespace-pre-wrap text-forest">{t.intro.rating}</p>

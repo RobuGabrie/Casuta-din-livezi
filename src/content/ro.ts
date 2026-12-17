@@ -95,6 +95,23 @@ export const ro = {
       more: "Tot ce e de văzut în apropiere",
     },
   },
+  stayRequest: {
+    title: "Când vii la noi?",
+    from: "Sosire",
+    to: "Plecare",
+    guests: "Persoane",
+    choose: "Alege data",
+    submit: "Întreabă dacă e liber",
+    note: "Cererea se deschide în WhatsApp. Nu plătești nimic acum.",
+    missing: { from: "Alege ziua în care ajungi.", to: "Alege ziua în care pleci." },
+    dialog: "Alege perioada",
+    pick: { from: "Alege ziua sosirii", to: "Alege ziua plecării" },
+    clear: "Șterge datele",
+    done: "Gata",
+    nights: { one: "o noapte", few: "{n} nopți", other: "{n} de nopți" },
+    guestsCount: { one: "o persoană", few: "{n} persoane", other: "{n} de persoane" },
+    message: "Bună ziua! Este liberă căsuța de pe {from} până pe {to} ({nights}), pentru {guests}?",
+  },
   stay: {
     hero: {
       index: "01 / Cacica, Bucovina",

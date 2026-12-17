@@ -97,6 +97,23 @@ export const en: typeof ro = {
       more: "Everything worth seeing nearby",
     },
   },
+  stayRequest: {
+    title: "When are you coming?",
+    from: "Arrival",
+    to: "Departure",
+    guests: "Guests",
+    choose: "Choose a date",
+    submit: "Ask if it’s free",
+    note: "Your request opens in WhatsApp. Nothing to pay now.",
+    missing: { from: "Choose the day you arrive.", to: "Choose the day you leave." },
+    dialog: "Choose your dates",
+    pick: { from: "Choose your arrival day", to: "Choose your departure day" },
+    clear: "Clear dates",
+    done: "Done",
+    nights: { one: "1 night", few: "{n} nights", other: "{n} nights" },
+    guestsCount: { one: "1 guest", few: "{n} guests", other: "{n} guests" },
+    message: "Hello! Is the cottage free from {from} to {to} ({nights}), for {guests}?",
+  },
   stay: {
     hero: {
       index: "01 / Cacica, Bucovina",
