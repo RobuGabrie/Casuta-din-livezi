@@ -21,7 +21,7 @@ export const site = {
   instagramStayUrl: "https://www.instagram.com/casutadinlivezi_pensiune",
   instagramKitchenUrl: "https://www.instagram.com/casutadinlivezi_pgl",
   foundedYear: 2026,
-  // TODO: largest party the cottage sleeps; to be confirmed by the family.
+  // Largest party the cottage sleeps (confirmed by the family).
   stayMaxGuests: 6,
   // Table request form. The kitchen serves 11:00–18:00 and a table is booked for at most
   // `tableHours`, so the last start time is 16:00.
